@@ -1,0 +1,6 @@
+test_id,test_category,reset,enable,input_a,input_b,expected_output,observed_output,result,notes
+V01,Normal operation,0,1,1,1,1,1,PASS,All enabling conditions are satisfied.
+V02,Reset asserted,1,1,1,1,0,0,PASS,Active-HIGH reset forces output LOW.
+V03,Enable disabled,0,0,1,1,0,0,PASS,Output is LOW when enable is 0.
+V04,Unknown input,0,1,x,1,x,x,PASS,Four-state simulation check; input_a is unknown.
+V05,High-impedance input,0,1,z,1,x,x,PASS,Four-state simulation check; input_a is high impedance.

@@ -1,0 +1,7 @@
+field_name,data_type,description
+case_id,String,Unique identifier for each practice test case.
+reset,1-bit binary (0/1),"Active-HIGH reset input. When 1, output Y is 0."
+enable,1-bit binary (0/1),Enable control input.
+input_a,1-bit binary (0/1),First data input.
+input_b,1-bit binary (0/1),Second data input.
+expected_output,1-bit binary (0/1),Expected output calculated from Y = (~reset) & enable & input_a & input_b.
